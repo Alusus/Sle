@@ -20,7 +20,7 @@
 
 @دمج وحدة مـتم {
     @دمج وحدة طـرفية {
-        عرف أدخل_محرفا_خلسة: لقب getStealthChar؛
-        عرف أدخل_نصا_خلسة: لقب getStealthString؛
+        ترجمة ar أدخل_محرفا_خلسة: getStealthChar؛
+        ترجمة ar أدخل_نصا_خلسة: getStealthString؛
     }
 }

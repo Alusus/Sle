@@ -22,15 +22,15 @@ import "Srl/Time";
 @merge module Srl {
     @merge module Time {
         function getStringLocalDateTime (timestamp: ArchInt) => String {
-            def time: DetailedTime;
+            var time: DetailedTime;
             getDetailedLocalTime(timestamp~ptr, time~ptr);
-            def offset: ArchInt = time.timezoneOffset;
-            def sign: Char = '+';
+            var offset: ArchInt = time.timezoneOffset;
+            var sign: Char = '+';
             if offset < 0 {
                 sign = '-';
                 offset = 0 - offset;
             }
-            def buf: array[Char, 100];
+            var buf: array[Char, 100];
             String.assign(
                 buf~ptr, "%04d-%02d-%02dT%02d:%02d:%02d%c%02d:%02d",
                 time.year + 1900, time.month + 1, time.day, time.hour, time.minute, time.second,
@@ -40,9 +40,9 @@ import "Srl/Time";
         }
 
         function getStringUTCDateTime (timestamp: ArchInt) => String {
-            def time: DetailedTime;
+            var time: DetailedTime;
             getDetailedUTCTime(timestamp~ptr, time~ptr);
-            def buf: array[Char, 100];
+            var buf: array[Char, 100];
             String.assign(
                 buf~ptr, "%04d-%02d-%02dT%02d:%02d:%02d+00:00",
                 time.year + 1900, time.month + 1, time.day, time.hour, time.minute, time.second

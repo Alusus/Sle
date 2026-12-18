@@ -20,24 +20,24 @@
 
 @دمج وحدة مـتم {
     @دمج وحدة شـبكة {
-        عرف طـلب: لقب Request؛
+        ترجمة ar طـلب: Request؛
         @دمج صنف طـلب {
-            عرف الرابط: لقب url؛
-            عرف مفتاح_المصادقة: لقب authKey؛
-            عرف نوع_المصادقة: لقب authType؛
-            عرف نوع_البيانات: لقب contentType؛
-            عرف متن_الرد: لقب responseBody؛
-            عرف رمز_حالة_الرد: لقب responseHttpStatus؛
-            عرف مصفوفة_ترويسة_الطلب: لقب httpHeaderArray؛
-            عرف إطناب: لقب verbose؛
+            ترجمة ar الرابط: url؛
+            ترجمة ar مفتاح_المصادقة: authKey؛
+            ترجمة ar نوع_المصادقة: authType؛
+            ترجمة ar نوع_البيانات: contentType؛
+            ترجمة ar متن_الرد: responseBody؛
+            ترجمة ar رمز_حالة_الرد: responseHttpStatus؛
+            ترجمة ar مصفوفة_ترويسة_الطلب: httpHeaderArray؛
+            ترجمة ar إطناب: verbose؛
 
-            عرف أرسل: لقب post؛
-            عرف هات: لقب get؛
-            عرف احذف: لقب delete؛
-            عرف ضع_ملف: لقب putFile;
-            عرف إس_إم_تي_بي: لقب smtp؛
-            عرف أرسل_بريد: لقب sendEmail;
-            عرف اضف_ترويسة: لقب addHeader;
+            ترجمة ar أرسل: post؛
+            ترجمة ar هات: get؛
+            ترجمة ar احذف: delete؛
+            ترجمة ar ضع_ملف: putFile;
+            ترجمة ar إس_إم_تي_بي: smtp؛
+            ترجمة ar أرسل_بريد: sendEmail;
+            ترجمة ar أضف_ترويسة: addHeader;
         }
     }
 }

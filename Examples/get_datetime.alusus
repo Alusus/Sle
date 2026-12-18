@@ -1,8 +1,8 @@
 import "Srl/Console";
 import "Srl/String";
 import "Apm";
-Apm.importPackage("Alusus/Sle@0.3", "Srl/Time.alusus");
+Apm.importPackage("Alusus/Sle@1.0", "Srl/Time.alusus");
 use Srl;
 
-def datetime: String = Time.getStringUTCDateTime(1769207481);
+var datetime: String = Time.getStringUTCDateTime(1769207481);
 Console.print("Date and Time: %s\n", datetime.buf);

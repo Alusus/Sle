@@ -19,5 +19,5 @@
 اشمل "../Srl/misc"؛
 
 @دمج وحدة مـتم {
-    عرف محارف_أو_قيمة_مبدئية: لقب charsPtrOrDefault؛
+    ترجمة ar محارف_أو_قيمة_مبدئية: charsPtrOrDefault؛
 }

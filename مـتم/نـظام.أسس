@@ -20,7 +20,7 @@
 
 @دمج وحدة مـتم {
     @دمج وحدة نـظام {
-        عرف هات_لغة_النظام: لقب getSystemLanguage؛
-        عرف متغير_محيطي_أو_قيمة_مبدئية: لقب envVarOrDefault؛
+        ترجمة ar هات_لغة_النظام: getSystemLanguage؛
+        ترجمة ar متغير_محيطي_أو_قيمة_مبدئية: envVarOrDefault؛
     }
 }

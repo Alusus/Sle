@@ -18,8 +18,7 @@
  */
 
 import "Srl/String";
-import "Core/Ast";
-import "Spp";
+import "compiler";
 import "Srl/misc";
 
 @merge module AstHelpers {

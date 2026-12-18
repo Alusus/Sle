@@ -20,11 +20,11 @@
 
 @دمج وحدة مـتم {
     @دمج وحدة ذاكـرة {
-        عرف هيئ_الحجز_المسبق: لقب initializePreallocation؛
-        عرف صفر_الحجز_المسبق: لقب cleanupPreallocation؛
+        ترجمة ar هيئ_الحجز_المسبق: initializePreallocation؛
+        ترجمة ar صفر_الحجز_المسبق: cleanupPreallocation؛
 
-        عرف ابدأ_الحجز_المسبق: لقب startPreallocation؛
-        عرف أنه_الحجز_المسبق: لقب endPreallocation؛
-        عرف نفذ_مع_حجز_مسبق: لقب runWithPreallocation؛
+        ترجمة ar ابدأ_الحجز_المسبق: startPreallocation؛
+        ترجمة ar أنه_الحجز_المسبق: endPreallocation؛
+        ترجمة ar نفذ_مع_حجز_مسبق: runWithPreallocation؛
     }
 }

@@ -21,12 +21,12 @@
 @دمج وحدة مـتم {
     ماكرو اضبط_سردا_رقيما {
 ‏        setupIntEnum[];
-        عرف القيمة: لقب val؛
+        ترجمة ar القيمة: val؛
     }
-    عرف قيمة_سرد_رقمية: لقب enumIntValue؛
+    ترجمة ar قيمة_سرد_رقمية: enumIntValue؛
     ماكرو اضبط_سردا_نصيا {
         ‏setupStringEnum[]؛
-        عرف القيمة: لقب val؛
+        ترجمة ar القيمة: val؛
     }
-    عرف قيمة_سرد_نصية: لقب enumStringValue؛
+    ترجمة ar قيمة_سرد_نصية: enumStringValue؛
 }

@@ -8,12 +8,12 @@ of Alusus programming language.
 
 ## Importing the Library
 
-This library is organized into separate modules. To use a module, import it using `Apm.importFile` with
+This library is organized into separate modules. To use a module, import it using `Apm.importPackage` with
 the package name as the first argument and the modules' paths as the second argument:
 
 ```
 import "Apm";
-Apm.importPackage("Alusus/Sle@0.3", { "<module1_path>", "<module2_path>", ... });
+Apm.importPackage("Alusus/Sle@1.0", { "<module1_path>", "<module2_path>", ... });
 ```
 
 **Available modules:**
@@ -32,11 +32,11 @@ Apm.importPackage("Alusus/Sle@0.3", { "<module1_path>", "<module2_path>", ... })
 import "Srl/Console";
 import "Srl/String";
 import "Apm";
-Apm.importPackage("Alusus/Sle@0.3", { "Srl/Console.alusus", "Srl/Time.alusus" });
+Apm.importPackage("Alusus/Sle@1.0", { "Srl/Console.alusus", "Srl/Time.alusus" });
 use Srl;
 
-def password: String = Console.getStealthString();
-def datetime: String = Time.getCurrentStringLocalDateTime();
+var password: String = Console.getStealthString();
+var datetime: String = Time.getCurrentStringLocalDateTime();
 ```
 
 ---

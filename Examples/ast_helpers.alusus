@@ -1,13 +1,13 @@
 import "Srl/Console";
 import "Srl/System";
 import "Apm";
-Apm.importPackage("Alusus/Sle@0.3", "AstHelpers.alusus");
+Apm.importPackage("Alusus/Sle@1.0", "AstHelpers.alusus");
 use Srl;
 use AstHelpers;
 
-def i: Int = 42;
-def s: CharsPtr = "strval";
-def ns: CharsPtr = 0;
+var i: Int = 42;
+var s: CharsPtr = "strval";
+var ns: CharsPtr = 0;
 System.setEnv("mycustomenvvar", "envval", 1);
 System.setEnv("mycustomintenvvar", "45", 1);
 

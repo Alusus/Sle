@@ -1,8 +1,8 @@
 import "Srl/Console";
 import "Srl/String";
 import "Apm";
-Apm.importPackage("Alusus/Sle@0.3", "Srl/System.alusus");
+Apm.importPackage("Alusus/Sle@1.0", "Srl/System.alusus");
 use Srl;
 
-def lang: String = System.getSystemLanguage();
+var lang: String = System.getSystemLanguage();
 Console.print("System language: %s\n", lang.buf);
